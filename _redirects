@@ -1,0 +1,45 @@
+# Ta'amu redesign — legacy taamu.org (Wix) URL redirects
+# Real content, moved to its new home
+/wondering-jew-video-library     /portfolio/wondering-jew.html         301
+/quotes                          /portfolio/quotes.html                301
+/weeklyquotes                    /portfolio/quotes.html                301
+/weekly-quote                    /portfolio/quotes.html                301
+/pesach-booklet                  /portfolio/quotes.html                301
+/yom-tov                         /portfolio/quotes.html                301
+/creative-expressions            /portfolio/creative-expressions.html  301
+/machsom-lworries                /portfolio/machsom-lworries.html      301
+/machom-l-worries                /portfolio/machsom-lworries.html      301
+/portfolio                       /portfolio.html                       301
+/giving-opportunities             /giving.html                          301
+/order-via-taamu                 /order.html                           301
+/order-via-taamu-1               /order.html                           301
+/taste-of-torah                  /classes.html                         301
+/awards                          /classes.html                         301
+/meet-rabbi-aryeh-royde          /about.html                           301
+/mission-and-vision              /about.html                           301
+/events                          /events.html                          301
+/testimonial                     /testimonials.html                    301
+/contact2                        /contact.html                         301
+/contact-10                      /contact.html                         301
+
+# Direct Wix file downloads (PDFs), linked from pesach-booklet / yom-tov pages — same PDFs now live under assets/docs
+/_files/ugd/a8004f_7fabfa0a87be473fba34cb6e09b5d8e6.pdf   /assets/docs/pesach-booklet.pdf      301
+/_files/ugd/a8004f_fb05c3f518d14b7c946e84fb58cf9f00.pdf   /assets/docs/days-of-creation.pdf    301
+
+# Abandoned Wix widgets / empty member-area stubs with no real content -> home
+/prayer-swap                     /   301
+/blank                           /   301
+/members                         /   301
+/login-page                      /   301
+/adopt-a-sister                  /   301
+/plans-pricing                   /   301
+/team-4                          /   301
+/forum                           /   301
+/calender-event                  /   301
+/chesed-swap                     /   301
+/service-page/tammu-website      /   301
+/bookonline                      /   301
+
+# Wix demo "My Portfolio" placeholder collection + its 6 sample projects -> real portfolio hub
+/portfolio-collections/my-portfolio      /portfolio.html   301
+/portfolio-collections/my-portfolio/*    /portfolio.html   301

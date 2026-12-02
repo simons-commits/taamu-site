@@ -1,0 +1,191 @@
+{
+  "updated_at": "2026-12-01T16:16:22.996317+00:00",
+  "count": 15,
+  "series": [
+    "Birchas Hashachar",
+    "Days of Creation",
+    "Yom Tov"
+  ],
+  "videos": [
+    {
+      "id": "1l_GvS664X85gpWU75i5TYXGC_qnmwp5K",
+      "title": "Introduction to Tefillah (Oct 21)",
+      "series": "Birchas Hashachar",
+      "topic": "Birchas Hashachar",
+      "duration": "57:02",
+      "duration_sec": 3422.2,
+      "featured": false,
+      "preview_url": "https://drive.google.com/file/d/1l_GvS664X85gpWU75i5TYXGC_qnmwp5K/preview",
+      "watch_url": "https://drive.google.com/file/d/1l_GvS664X85gpWU75i5TYXGC_qnmwp5K/view?usp=drivesdk",
+      "synced_at": "2026-11-27T00:29:14.597133+00:00"
+    },
+    {
+      "id": "10V6FEQ8Ckt75W1i0Q0xXccywBROzqq_0",
+      "title": "Hanoisan Lasechvi Bina (Oct 28)",
+      "series": "Birchas Hashachar",
+      "topic": "Birchas Hashachar",
+      "duration": "47:34",
+      "duration_sec": 2853.9,
+      "featured": false,
+      "preview_url": "https://drive.google.com/file/d/10V6FEQ8Ckt75W1i0Q0xXccywBROzqq_0/preview",
+      "watch_url": "https://drive.google.com/file/d/10V6FEQ8Ckt75W1i0Q0xXccywBROzqq_0/view?usp=drivesdk",
+      "synced_at": "2026-11-27T00:22:43.051051+00:00"
+    },
+    {
+      "id": "1629N3y9Fjraxf7qu5Lr7vvtSStX18iD8",
+      "title": "שלא עשני גוי (Nov 11)",
+      "series": "Birchas Hashachar",
+      "topic": "Birchas Hashachar",
+      "duration": "1:00:41",
+      "duration_sec": 3640.7,
+      "featured": false,
+      "preview_url": "https://drive.google.com/file/d/1629N3y9Fjraxf7qu5Lr7vvtSStX18iD8/preview",
+      "watch_url": "https://drive.google.com/file/d/1629N3y9Fjraxf7qu5Lr7vvtSStX18iD8/view?usp=drivesdk",
+      "synced_at": "2026-11-27T00:04:16.834736+00:00"
+    },
+    {
+      "id": "1q8H_hN3-6EPrfCTUyRTVaQ0p_aSJIPjJ",
+      "title": "שלא עשני עבד (Nov 18)",
+      "series": "Birchas Hashachar",
+      "topic": "Birchas Hashachar",
+      "duration": "55:55",
+      "duration_sec": 3354.6,
+      "featured": false,
+      "preview_url": "https://drive.google.com/file/d/1q8H_hN3-6EPrfCTUyRTVaQ0p_aSJIPjJ/preview",
+      "watch_url": "https://drive.google.com/file/d/1q8H_hN3-6EPrfCTUyRTVaQ0p_aSJIPjJ/view?usp=drivesdk",
+      "synced_at": "2026-11-27T00:11:58.099619+00:00"
+    },
+    {
+      "id": "1Q1ms3tPHFsMxCOha0c4jQO7A8H5xUhsg",
+      "title": "שלא עשני אשה (Nov 25)",
+      "series": "Birchas Hashachar",
+      "topic": "Birchas Hashachar",
+      "duration": "52:28",
+      "duration_sec": 3147.7,
+      "featured": false,
+      "preview_url": "https://drive.google.com/file/d/1Q1ms3tPHFsMxCOha0c4jQO7A8H5xUhsg/preview",
+      "watch_url": "https://drive.google.com/file/d/1Q1ms3tPHFsMxCOha0c4jQO7A8H5xUhsg/view?usp=drivesdk",
+      "synced_at": "2026-11-27T00:17:00.753996+00:00"
+    },
+    {
+      "id": "1K2qRJslN6-0HS503MEZ-CMW58IPN5B5J",
+      "title": "Day 1 of Creation (Oct 20)",
+      "series": "Days of Creation",
+      "topic": "Days of Creation",
+      "duration": "40:31",
+      "duration_sec": 2430.8,
+      "featured": false,
+      "preview_url": "https://drive.google.com/file/d/1K2qRJslN6-0HS503MEZ-CMW58IPN5B5J/preview",
+      "watch_url": "https://drive.google.com/file/d/1K2qRJslN6-0HS503MEZ-CMW58IPN5B5J/view?usp=drivesdk",
+      "synced_at": "2026-11-27T01:06:09.454834+00:00"
+    },
+    {
+      "id": "1B3OlWd_I8onbINvx188AYhlRcv-ilDzV",
+      "title": "Day 2 of Creation (Oct 28)",
+      "series": "Days of Creation",
+      "topic": "Days of Creation",
+      "duration": "53:40",
+      "duration_sec": 3219.8,
+      "featured": false,
+      "preview_url": "https://drive.google.com/file/d/1B3OlWd_I8onbINvx188AYhlRcv-ilDzV/preview",
+      "watch_url": "https://drive.google.com/file/d/1B3OlWd_I8onbINvx188AYhlRcv-ilDzV/view?usp=drivesdk",
+      "synced_at": "2026-11-27T00:59:37.848805+00:00"
+    },
+    {
+      "id": "11mQ5TzkZAO-Q6E7QfcC3LGsG9rY--NR8",
+      "title": "Day 3 of Creation (Nov 11)",
+      "series": "Days of Creation",
+      "topic": "Days of Creation",
+      "duration": "50:57",
+      "duration_sec": 3057.4,
+      "featured": false,
+      "preview_url": "https://drive.google.com/file/d/11mQ5TzkZAO-Q6E7QfcC3LGsG9rY--NR8/preview",
+      "watch_url": "https://drive.google.com/file/d/11mQ5TzkZAO-Q6E7QfcC3LGsG9rY--NR8/view?usp=drivesdk",
+      "synced_at": "2026-11-27T00:44:28.509986+00:00"
+    },
+    {
+      "id": "1538B6rOyso3iTmWj5uIiZtbwcbgm-Pcd",
+      "title": "Day 4 of Creation (Nov 26)",
+      "series": "Days of Creation",
+      "topic": "Days of Creation",
+      "duration": "42:32",
+      "duration_sec": 2552.2,
+      "featured": false,
+      "preview_url": "https://drive.google.com/file/d/1538B6rOyso3iTmWj5uIiZtbwcbgm-Pcd/preview",
+      "watch_url": "https://drive.google.com/file/d/1538B6rOyso3iTmWj5uIiZtbwcbgm-Pcd/view?usp=drivesdk",
+      "synced_at": "2026-11-27T00:51:01.293364+00:00"
+    },
+    {
+      "id": "1KM0qffiJ6_7gDa4HcjPnd4tpoCZevzcL",
+      "title": "Day 5 of Creation (Dec 3)",
+      "series": "Days of Creation",
+      "topic": "Days of Creation",
+      "duration": "46:15",
+      "duration_sec": 2775.1,
+      "featured": false,
+      "preview_url": "https://drive.google.com/file/d/1KM0qffiJ6_7gDa4HcjPnd4tpoCZevzcL/preview",
+      "watch_url": "https://drive.google.com/file/d/1KM0qffiJ6_7gDa4HcjPnd4tpoCZevzcL/view?usp=drivesdk",
+      "synced_at": "2026-11-27T00:36:32.324039+00:00"
+    },
+    {
+      "id": "16v9pNbome_LGKI61_JfkIxjA4nfppRFf",
+      "title": "Day 6 of Creation (Dec 2)",
+      "series": "Days of Creation",
+      "topic": "Days of Creation",
+      "duration": "38:29",
+      "duration_sec": 2309.4,
+      "featured": false,
+      "preview_url": "https://drive.google.com/file/d/16v9pNbome_LGKI61_JfkIxjA4nfppRFf/preview",
+      "watch_url": "https://drive.google.com/file/d/16v9pNbome_LGKI61_JfkIxjA4nfppRFf/view?usp=drivesdk",
+      "synced_at": "2026-11-26T23:47:03.348495+00:00"
+    },
+    {
+      "id": "1LmoWXbCVDXmiid6BHtWK6gQVKW6jeypv",
+      "title": "Elul (Sep 9)",
+      "series": "Yom Tov",
+      "topic": "Yom Tov",
+      "duration": "57:46",
+      "duration_sec": 3465.6,
+      "featured": false,
+      "preview_url": "https://drive.google.com/file/d/1LmoWXbCVDXmiid6BHtWK6gQVKW6jeypv/preview",
+      "watch_url": "https://drive.google.com/file/d/1LmoWXbCVDXmiid6BHtWK6gQVKW6jeypv/view?usp=drivesdk",
+      "synced_at": "2026-11-27T01:21:46.054375+00:00"
+    },
+    {
+      "id": "1WRy1R8dbbGtBgdQzNIA4q8lRN96mqP_G",
+      "title": "Rosh Hashanah (Sep 16)",
+      "series": "Yom Tov",
+      "topic": "Yom Tov",
+      "duration": "53:14",
+      "duration_sec": 3194.5,
+      "featured": false,
+      "preview_url": "https://drive.google.com/file/d/1WRy1R8dbbGtBgdQzNIA4q8lRN96mqP_G/preview",
+      "watch_url": "https://drive.google.com/file/d/1WRy1R8dbbGtBgdQzNIA4q8lRN96mqP_G/view?usp=drivesdk",
+      "synced_at": "2026-11-27T01:28:02.790247+00:00"
+    },
+    {
+      "id": "1_KCQvoRIDZk2d2ks-OCLOBWi7tRKFTrh",
+      "title": "Yom Kippur & Sukkos (Sep 30)",
+      "series": "Yom Tov",
+      "topic": "Yom Tov",
+      "duration": "42:33",
+      "duration_sec": 2552.6,
+      "featured": false,
+      "preview_url": "https://drive.google.com/file/d/1_KCQvoRIDZk2d2ks-OCLOBWi7tRKFTrh/preview",
+      "watch_url": "https://drive.google.com/file/d/1_KCQvoRIDZk2d2ks-OCLOBWi7tRKFTrh/view?usp=drivesdk",
+      "synced_at": "2026-11-27T01:34:03.544293+00:00"
+    },
+    {
+      "id": "1TCK9ayidpQcP6TbvA8-lGY7QRPwSo_SR",
+      "title": "Chanukah Shiur (Dec 9)",
+      "series": "Yom Tov",
+      "topic": "Yom Tov",
+      "duration": "55:15",
+      "duration_sec": 3314.9,
+      "featured": false,
+      "preview_url": "https://drive.google.com/file/d/1TCK9ayidpQcP6TbvA8-lGY7QRPwSo_SR/preview",
+      "watch_url": "https://drive.google.com/file/d/1TCK9ayidpQcP6TbvA8-lGY7QRPwSo_SR/view?usp=drivesdk",
+      "synced_at": "2026-11-27T01:14:56.070116+00:00"
+    }
+  ]
+}

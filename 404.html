@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Page Not Found — Ta'amu</title>
+  <script>
+    (function () {
+      var p = window.location.pathname.toLowerCase();
+      if (p.indexOf('/_files/ugd/a8004f_7fabfa0a87be473fba34cb6e09b5d8e6.pdf') === 0) {
+        window.location.replace('/assets/docs/pesach-booklet.pdf');
+      } else if (p.indexOf('/_files/ugd/a8004f_fb05c3f518d14b7c946e84fb58cf9f00.pdf') === 0) {
+        window.location.replace('/assets/docs/days-of-creation.pdf');
+      } else if (p.indexOf('/portfolio-collections/my-portfolio') === 0) {
+        window.location.replace('/portfolio.html');
+      }
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body style="padding:4rem 1.5rem;text-align:center;font-family:system-ui,sans-serif;">
+  <h1>Page Not Found</h1>
+  <p>We couldn't find that page. Visit the <a href="/">Ta'amu home page</a>.</p>
+</body>
+</html>

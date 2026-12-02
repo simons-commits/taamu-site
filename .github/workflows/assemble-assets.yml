@@ -1,0 +1,41 @@
+name: Assemble Large Static Assets
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassemble chunked assets and verify SHA256
+        run: |
+          python3 - <<'PY'
+          import json, hashlib, pathlib, shutil
+          mpath = pathlib.Path("_assemble_chunks/manifest.json")
+          if not mpath.exists():
+              print("No manifest found, exiting.")
+              raise SystemExit(0)
+          manifest = json.loads(mpath.read_text())
+          for item in manifest:
+              target = pathlib.Path(item["target"])
+              target.parent.mkdir(parents=True, exist_ok=True)
+              h = hashlib.sha256()
+              with target.open("wb") as out:
+                  for chunk_rel in item["chunks"]:
+                      data = pathlib.Path(chunk_rel).read_bytes()
+                      out.write(data)
+                      h.update(data)
+              assert h.hexdigest() == item["sha256"], f"SHA mismatch for {target}: {h.hexdigest()} != {item['sha256']}"
+              print(f"Verified {target} ({target.stat().st_size} bytes, sha256={h.hexdigest()[:12]})")
+          shutil.rmtree("_assemble_chunks")
+          pathlib.Path(".github/workflows/assemble-assets.yml").unlink(missing_ok=True)
+          PY
+      - name: Commit assembled assets and clean up workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Assemble large static assets and clean up temporary chunks"
+          git push origin main
