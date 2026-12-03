@@ -1,15 +1,28 @@
 {
-  "updated_at": "2026-12-01T16:16:22.996093+00:00",
-  "count": 58,
+  "updated_at": "2026-12-03T23:18:46.502234+00:00",
+  "count": 59,
   "topics": [
     "Chanukah",
     "Days of Creation",
     "Elul & Rosh Hashanah",
     "Shabbos",
+    "Shalom Bayis",
     "Tefillah & Emunah",
     "Yom Kippur & Sukkos"
   ],
   "videos": [
+    {
+      "id": "1stOu-kNHf6PoebYtGM2VaXFqgCD7TtmX",
+      "title": "Shabbos Short: For Shalom Bayis (Rabbi Royde)",
+      "series": "Shabbos",
+      "topic": "Shalom Bayis",
+      "duration": "1:29",
+      "duration_sec": 88.6,
+      "featured": true,
+      "preview_url": "https://drive.google.com/file/d/1stOu-kNHf6PoebYtGM2VaXFqgCD7TtmX/preview",
+      "watch_url": "https://drive.google.com/file/d/1stOu-kNHf6PoebYtGM2VaXFqgCD7TtmX/view?usp=drivesdk",
+      "synced_at": "2026-12-03T23:18:46.497760+00:00"
+    },
     {
       "id": "1JUCN5hKHYPGlql2lzuPyw5HEAKDpU7OM",
       "title": "Parsha Point: Vayishlach — Doron, Tefillah & Milchamah",
