@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support Ta'amu — Ways to Give</title>
+<meta name="description" content="Give to Ta'amu Inc. (501(c)(3), EIN 38-4304599) via Zeffy (2x Match), PayPal & Venmo, Matbia, OJC Fund, Pledger, or Zelle.">
+<meta property="og:title" content="Support Ta'amu — Ways to Give">
+<meta property="og:description" content="Give to Ta'amu Inc. (501(c)(3), EIN 38-4304599) via Zeffy (2x Match), PayPal & Venmo, Matbia, OJC Fund, Pledger, or Zelle.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://taamu.org/give/">
+<meta property="og:image" content="https://taamu.org/assets/logo.png">
+<link rel="canonical" href="https://taamu.org/give/">
+<link rel="icon" type="image/png" href="../assets/logo.png">
+<style>
+  :root {
+    --primary: #1b3556;
+    --primary-dark: #102138;
+    --accent: #c9a252;
+    --bg: #f8f6f1;
+    --ink: #1f1b18;
+    --muted: #645a52;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .top-band {
+    background: linear-gradient(155deg, var(--primary-dark) 0%, var(--primary) 100%);
+    color: #fff;
+    padding: 32px 18px 46px;
+    text-align: center;
+  }
+  .top-inner {
+    max-width: 520px;
+    margin: 0 auto;
+  }
+  .logo-badge {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 14px;
+    background: #fff;
+    border-radius: 18px;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  }
+  .logo-badge img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+  .eyebrow {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #f6dc99;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(246,220,153,0.35);
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  h1 {
+    margin: 0 0 8px;
+    font-size: 1.65rem;
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    color: #fff;
+  }
+  .tagline {
+    margin: 0 auto 16px;
+    font-size: 0.94rem;
+    color: rgba(255,255,255,0.9);
+    max-width: 440px;
+  }
+  .ein-bar {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px 10px;
+    background: rgba(255,255,255,0.13);
+    border: 1px solid rgba(255,255,255,0.24);
+    border-radius: 12px;
+    padding: 8px 14px;
+    font-size: 0.84rem;
+  }
+  .ein-bar strong { color: #fae2a3; }
+
+  .stack-wrap {
+    max-width: 540px;
+    margin: -24px auto 0;
+    padding: 0 14px 40px;
+  }
+  .stack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .card {
+    background: #fff;
+    border: 1px solid #e7dfd3;
+    border-radius: 16px;
+    padding: 18px 18px 16px;
+    box-shadow: 0 6px 20px rgba(25, 20, 16, 0.06);
+  }
+  .card.featured {
+    border: 2px solid var(--accent);
+    box-shadow: 0 10px 26px rgba(25, 20, 16, 0.1);
+  }
+  .card-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .card-left {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+  }
+  .icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.92rem;
+    flex-shrink: 0;
+  }
+  .card h2 {
+    margin: 0;
+    font-size: 1.08rem;
+    line-height: 1.2;
+    color: var(--ink);
+  }
+  .card-sub {
+    margin: 2px 0 0;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .badge {
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 3px 8px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .badge-gold { background: #fdf3da; color: #875900; border: 1px solid #ecd08b; }
+  .badge-soft { background: #f5f0e8; color: #64584e; border: 1px solid #e5dacb; }
+
+  .card-desc {
+    margin: 0 0 12px;
+    font-size: 0.88rem;
+    color: #463e38;
+  }
+  .details {
+    background: #faf6f0;
+    border: 1px solid #ede4d8;
+    border-radius: 10px;
+    padding: 8px 11px;
+    margin-bottom: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .d-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 0.82rem;
+  }
+  .d-lbl { color: var(--muted); }
+  .d-right { display: inline-flex; align-items: center; gap: 6px; }
+  .d-val {
+    font-weight: 700;
+    color: var(--ink);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.82rem;
+  }
+  .copy-btn {
+    background: #fff;
+    color: var(--primary-dark);
+    border: 1px solid #d9cdbd;
+    border-radius: 7px;
+    padding: 3px 9px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .copy-btn.copied { background: #1c6b42; color: #fff; border-color: #1c6b42; }
+
+  .cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 11px;
+    font-weight: 700;
+    font-size: 0.94rem;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: transform .1s ease, opacity .15s ease;
+  }
+  .cta:active { transform: scale(0.99); }
+  .cta-primary {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+  }
+  .cta-outline {
+    background: #fff;
+    color: var(--primary-dark);
+    border: 1.8px solid var(--primary);
+  }
+  .cta-outline.copied { background: #1c6b42; color: #fff; border-color: #1c6b42; }
+  .sub-link-wrap {
+    text-align: center;
+    margin-top: 8px;
+    font-size: 0.8rem;
+  }
+  .sub-link-wrap a { color: var(--primary); font-weight: 600; text-decoration: underline; }
+
+  .foot-card {
+    margin-top: 16px;
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--muted);
+    padding: 14px 12px 6px;
+    border-top: 1px solid #e7dfd3;
+  }
+  .foot-card a { color: var(--primary); font-weight: 600; text-decoration: none; }
+  .foot-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 14px;
+    margin-bottom: 10px;
+  }
+  .foot-fine { font-size: 0.76rem; color: #827870; margin: 0; }
+</style>
+</head>
+<body>
+  <header class="top-band">
+    <div class="top-inner">
+      <div class="logo-badge"><img src="../assets/logo.png" alt="Ta'amu"></div>
+      <div class="eyebrow">501(c)(3) Tax-Deductible Giving</div>
+      <h1>Support Ta’amu</h1>
+      <p class="tagline">Bringing a real, joyful taste of Torah to women and men everywhere — every gift helps grow the mission.</p>
+      <div class="ein-bar">
+        <span>Taamu Inc. &middot; EIN <strong>38-4304599</strong></span>
+        <button type="button" class="copy-btn" data-copy="38-4304599">Copy EIN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="stack-wrap">
+    <div class="stack">
+      
+        <article class="card featured">
+          <div class="card-head">
+            <div class="card-left">
+              <div class="icon" style="background:#ede9fe;color:#5b21b6;">Z</div>
+              <div>
+                <h2>Zeffy — Year-End 2x Match</h2>
+                <p class="card-sub">Card, Apple Pay & Bank (ACH)</p>
+              </div>
+            </div>
+            <span class="badge badge-gold">100% Fee-Free</span>
+          </div>
+          <p class="card-desc">Every dollar is matched 2x through Dec 31 with zero processing fees and an instant 501(c)(3) tax receipt.</p>
+          
+          <a href="https://www.zeffy.com/en-US/donation-form/grab-the-title-build-the-generation" class="cta cta-primary" target="_blank" rel="noopener">Double My Gift on Zeffy &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <div class="card-left">
+              <div class="icon" style="background:#dbeafe;color:#003087;">PP</div>
+              <div>
+                <h2>PayPal & Venmo</h2>
+                <p class="card-sub">Confirmed 501(c)(3) Charity Checkout</p>
+              </div>
+            </div>
+            <span class="badge badge-soft">Instant</span>
+          </div>
+          <p class="card-desc">Give in seconds using PayPal, Venmo, or card — verified charity account for Taamu Inc.</p>
+          
+          <a href="https://www.paypal.com/donate/?hosted_button_id=NYJVB6YRDVXD4" class="cta cta-outline" target="_blank" rel="noopener">Give via PayPal or Venmo &rarr;</a><div class="sub-link-wrap"><a href="https://www.paypal.com/US/fundraiser/charity/5280709" target="_blank" rel="noopener">Or give with 0% fees via PayPal Giving Fund &rarr;</a></div>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <div class="card-left">
+              <div class="icon" style="background:#e0f2fe;color:#075985;">M</div>
+              <div>
+                <h2>Matbia</h2>
+                <p class="card-sub">Matbia Card & Tzedakah Account</p>
+              </div>
+            </div>
+            <span class="badge badge-soft">DAF</span>
+          </div>
+          <p class="card-desc">Donate from your Matbia account online or in the app — search Taamu Inc. or enter our EIN.</p>
+          <div class="details">
+            <div class="d-row">
+              <span class="d-lbl">Charity Name</span>
+              <span class="d-right"><span class="d-val">Taamu Inc.</span></span>
+            </div>
+            <div class="d-row">
+              <span class="d-lbl">EIN / Tax ID</span>
+              <span class="d-right"><span class="d-val">38-4304599</span><button type="button" class="copy-btn" data-copy="38-4304599">Copy</button></span>
+            </div></div>
+          <a href="https://app.matbia.org/" class="cta cta-outline" target="_blank" rel="noopener">Open Matbia Portal &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <div class="card-left">
+              <div class="icon" style="background:#fef3c7;color:#92400e;">OJC</div>
+              <div>
+                <h2>The OJC Fund</h2>
+                <p class="card-sub">OJC Donor Platform & Certificates</p>
+              </div>
+            </div>
+            <span class="badge badge-soft">DAF</span>
+          </div>
+          <p class="card-desc">Recommend a grant to TAAMU INC directly inside your OJC Fund donor account.</p>
+          <div class="details">
+            <div class="d-row">
+              <span class="d-lbl">Charity Name</span>
+              <span class="d-right"><span class="d-val">TAAMU INC</span></span>
+            </div>
+            <div class="d-row">
+              <span class="d-lbl">EIN / Tax ID</span>
+              <span class="d-right"><span class="d-val">38-4304599</span><button type="button" class="copy-btn" data-copy="38-4304599">Copy</button></span>
+            </div></div>
+          <a href="https://ojcfund.org/" class="cta cta-outline" target="_blank" rel="noopener">Open OJC Fund &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <div class="card-left">
+              <div class="icon" style="background:#dcfce7;color:#166534;">P</div>
+              <div>
+                <h2>Pledger</h2>
+                <p class="card-sub">Pledger Charitable Fund & Card</p>
+              </div>
+            </div>
+            <span class="badge badge-soft">DAF</span>
+          </div>
+          <p class="card-desc">Send an online Pledger grant or recurring maaser gift to Taamu Inc.</p>
+          <div class="details">
+            <div class="d-row">
+              <span class="d-lbl">Charity Name</span>
+              <span class="d-right"><span class="d-val">Taamu Inc.</span></span>
+            </div>
+            <div class="d-row">
+              <span class="d-lbl">EIN / Tax ID</span>
+              <span class="d-right"><span class="d-val">38-4304599</span><button type="button" class="copy-btn" data-copy="38-4304599">Copy</button></span>
+            </div></div>
+          <a href="https://www.pledgercharitable.org/" class="cta cta-outline" target="_blank" rel="noopener">Open Pledger Portal &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <div class="card-left">
+              <div class="icon" style="background:#f3e8ff;color:#6d28d9;">Z$</div>
+              <div>
+                <h2>Zelle</h2>
+                <p class="card-sub">Instant Bank Transfer</p>
+              </div>
+            </div>
+            <span class="badge badge-soft">0% Fee</span>
+          </div>
+          <p class="card-desc">Send directly via Zelle to taamu026@gmail.com (include your name & email in the memo for a tax receipt).</p>
+          <div class="details">
+            <div class="d-row">
+              <span class="d-lbl">Zelle Email</span>
+              <span class="d-right"><span class="d-val">taamu026@gmail.com</span><button type="button" class="copy-btn" data-copy="taamu026@gmail.com">Copy</button></span>
+            </div></div>
+          <button type="button" class="cta cta-outline copy-btn-lg" data-copy="taamu026@gmail.com">Copy Zelle Email</button>
+        </article>
+    </div>
+
+    <div class="foot-card">
+      <div class="foot-links">
+        <a href="https://donate.stripe.com/aEUfZ04mX23e2ic144" target="_blank" rel="noopener">Direct Card (Stripe)</a>
+        <span>&middot;</span>
+        <a href="tel:+13477050156">(347) 705-0156</a>
+        <span>&middot;</span>
+        <a href="mailto:taamu026@gmail.com?subject=Donation">taamu026@gmail.com</a>
+      </div>
+      <p class="foot-fine">Taamu Inc. is a registered 501(c)(3) nonprofit (EIN 38-4304599). All donations are tax-deductible as allowed by law.</p>
+    </div>
+  </main>
+
+<script>
+document.querySelectorAll('[data-copy]').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    var val = btn.getAttribute('data-copy');
+    var orig = btn.textContent;
+    function ok() {
+      btn.textContent = 'Copied ✓';
+      btn.classList.add('copied');
+      setTimeout(function() { btn.textContent = orig; btn.classList.remove('copied'); }, 1800);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(val).then(ok).catch(function() {
+        var t = document.createElement('textarea'); t.value = val; document.body.appendChild(t); t.select(); document.execCommand('copy'); document.body.removeChild(t); ok();
+      });
+    } else {
+      var t = document.createElement('textarea'); t.value = val; document.body.appendChild(t); t.select(); document.execCommand('copy'); document.body.removeChild(t); ok();
+    }
+  });
+});
+</script>
+</body>
+</html>
