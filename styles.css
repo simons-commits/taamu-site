@@ -2514,3 +2514,25 @@ textarea:focus-visible {
     font-size: 18px;
   }
 }
+
+/* PayPal / Venmo spanning donate card */
+.give-card-wide {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  border-color: rgba(182, 134, 48, 0.45);
+  background: linear-gradient(135deg, #fffdf9 0%, #faf3e6 100%);
+}
+.give-card-wide .give-card-cta {
+  flex-shrink: 0;
+}
+@media (max-width: 720px) {
+  .give-card-wide {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .give-card-wide .btn {
+    width: 100%;
+  }
+}
