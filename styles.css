@@ -198,8 +198,10 @@ textarea:focus-visible {
 .main-nav {
   display: flex;
   align-items: center;
-  gap: 26px;
+  gap: 18px;
 }
+
+.main-nav a { white-space: nowrap; }
 
 .main-nav a.nav-link {
   font-size: 14.5px;
@@ -667,7 +669,7 @@ textarea:focus-visible {
 .programs-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 26px;
+  gap: 18px;
 }
 
 .program-card {
@@ -1417,7 +1419,9 @@ textarea:focus-visible {
   .main-nav.open {
     display: flex;
   }
-  .main-nav a.nav-link {
+  .main-nav a { white-space: nowrap; }
+
+.main-nav a.nav-link {
     padding: 8px 4px;
     font-size: 16px;
     border-bottom: 1px solid var(--border);
@@ -1509,7 +1513,7 @@ textarea:focus-visible {
 .portfolio-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 26px;
+  gap: 18px;
 }
 .portfolio-card {
   background: var(--bg-card);
@@ -2753,6 +2757,8 @@ textarea:focus-visible {
    Sponsors Page & Responsive Nav Polish (v20261210c)
    ========================================================================== */
 
+.main-nav a { white-space: nowrap; }
+
 .main-nav a.nav-link {
   white-space: nowrap;
 }
@@ -2765,7 +2771,9 @@ textarea:focus-visible {
   .main-nav {
     gap: 16px;
   }
-  .main-nav a.nav-link {
+  .main-nav a { white-space: nowrap; }
+
+.main-nav a.nav-link {
     font-size: 14px;
   }
 }
@@ -2791,7 +2799,9 @@ textarea:focus-visible {
   .main-nav.open {
     display: flex;
   }
-  .main-nav a.nav-link {
+  .main-nav a { white-space: nowrap; }
+
+.main-nav a.nav-link {
     padding: 8px 4px;
     font-size: 16px;
     border-bottom: 1px solid var(--border);
@@ -3189,4 +3199,49 @@ textarea:focus-visible {
   text-transform: uppercase;
   color: var(--walnut);
   margin-top: -8px;
+}
+
+
+/* ---------- Teen Mentorship Feature Banner ---------- */
+.teen-banner {
+  margin-top: 28px;
+  background: linear-gradient(135deg, #271b13 0%, #1b120c 100%);
+  color: #faf4ea;
+  border: 1px solid rgba(198, 147, 50, 0.35);
+  border-radius: var(--radius);
+  padding: 34px 36px;
+  display: grid;
+  grid-template-columns: 1.5fr auto;
+  gap: 28px;
+  align-items: center;
+  box-shadow: var(--shadow-md);
+}
+.teen-banner h3 {
+  font-family: var(--serif);
+  font-size: clamp(26px, 2.8vw, 34px);
+  color: #fff;
+  margin: 6px 0 10px;
+  line-height: 1.15;
+}
+.teen-banner p {
+  margin: 0;
+  color: rgba(250, 244, 234, 0.88);
+  font-size: 15.5px;
+  line-height: 1.6;
+  max-width: 720px;
+}
+.teen-banner-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-end;
+}
+@media (max-width: 900px) {
+  .teen-banner {
+    grid-template-columns: 1fr;
+    padding: 26px 22px;
+  }
+  .teen-banner-actions {
+    align-items: flex-start;
+  }
 }
